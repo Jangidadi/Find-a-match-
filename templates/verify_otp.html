@@ -1,0 +1,21 @@
+
+
+
+
+
+<!-- verify_otp.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Verify OTP</title>
+</head>
+<body>
+    <h2>Verify Your Phone Number</h2>
+    <form method="POST" action="{{ url_for('verify_otp') }}">
+        <input type="hidden" name="email" value="{{ email }}">
+        <label for="otp">Enter OTP:</label>
+        <input type="text" name="otp" required>
+        <button type="submit">Verify OTP</button>
+    </form>
+</body>
+</html>
